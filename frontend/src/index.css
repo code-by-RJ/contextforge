@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.markdown-body h1 { @apply text-2xl font-bold mt-6 mb-3 text-accent; }
+.markdown-body h2 { @apply text-xl font-semibold mt-5 mb-2 text-accent; }
+.markdown-body h3 { @apply text-lg font-semibold mt-4 mb-2; }
+.markdown-body p { @apply mb-3 leading-relaxed text-neutral-300; }
+.markdown-body ul { @apply list-disc list-inside mb-3 space-y-1 text-neutral-300; }
+.markdown-body code { @apply bg-neutral-800 px-1.5 py-0.5 rounded text-sm; }
+.markdown-body pre { @apply bg-neutral-900 p-3 rounded-lg overflow-x-auto mb-3 border border-neutral-800; }
